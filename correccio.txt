@@ -1,0 +1,15 @@
+Exercici 1. 1.75/2
+Calia mostrar els últims 5 volums, no els múltiples de 5.
+
+Exercici 2. 2/2
+  
+Exercici 3. 1.75/2
+La nota mitjana del 3r trimestre de mates havia de ser 7.5
+  
+Exercici 4. 2/2
+
+Jupyter: 1/1
+
+Github: 1/1
+
+Nota final: 9.5/10
